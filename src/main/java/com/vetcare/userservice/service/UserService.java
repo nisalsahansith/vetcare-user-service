@@ -1,0 +1,19 @@
+package com.vetcare.userservice.service;
+
+import com.vetcare.userservice.dto.UserRequest;
+import com.vetcare.userservice.dto.UserResponse;
+
+import java.util.List;
+
+public interface UserService {
+
+    UserResponse createUser(UserRequest request);
+
+    List<UserResponse> getAllUsers();
+
+    UserResponse getUserById(Long id);
+
+    UserResponse updateUser(Long id, UserRequest request);
+
+    void deleteUser(Long id);
+}
